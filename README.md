@@ -17,8 +17,8 @@
 
 <div align="center">
   <h3>📊 Estatísticas no GitHub</h3>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Paulataysa27&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paulataysa27&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
+  <img height="170em" src="https://streak-stats.demolab.com?user=Paulataysa27&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Paulataysa27&theme=tokyonight" alt="Linguagens mais usadas" />
 </div>
 
 <br/>
