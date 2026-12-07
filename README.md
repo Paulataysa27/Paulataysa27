@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Desenvolvedora Backend em formação 💻</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=999999&color=38BDF8&center=true&vCenter=true&width=650&height=45&lines=Desenvolvedora+Backend+em+forma%C3%A7%C3%A3o" alt="Desenvolvedora Backend em formação" />
   <h3>Python | Linguagem C | Git & GitHub</h3>
   <p>Construindo base sólida em lógica de programação, manipulação de dados e versionamento via terminal.</p>
 </div>
