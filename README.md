@@ -1,10 +1,8 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Ol%C3%A1%2C+eu+sou+a+Paula!+%F0%9F%91%8B;Desenvolvedora+Backend+em+forma%C3%A7%C3%A3o;Python+%7C+Linguagem+C+%7C+Git" alt="Typing SVG" />
+  <h1>Olá, eu sou a Paula! 👋</h1>
+  <h3>Desenvolvedora Backend em formação | Python & Linguagem C</h3>
+  <p>Construindo base sólida em lógica de programação, manipulação de dados e versionamento via terminal.</p>
 </div>
-
-<p align="center">
-  Construindo base sólida em <strong>Backend</strong>, lógica de programação, manipulação de dados e versionamento via terminal.
-</p>
 
 <br/>
 
