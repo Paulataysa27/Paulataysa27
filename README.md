@@ -16,6 +16,7 @@
 <div align="center">
   <h3>📊 Estatísticas no GitHub</h3>
   <img height="165em" src="https://streak-stats.demolab.com?user=Paulataysa27&theme=cobalt&hide_border=true" alt="GitHub Streak" />
+  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Paulataysa27&layout=compact&theme=cobalt&hide_border=true&exclude_langs=css,html" alt="Linguagens mais usadas" />
 </div>
 
 <br/>
