@@ -24,12 +24,12 @@
 <div align="center">
   <h3>📫 Onde me encontrar</h3>
   <a href="SEU_LINK_DO_LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
   </a>
   <a href="mailto:SEU_EMAIL@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-0284C7?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
   </a>
   <a href="SEU_LINK_DO_DISCORD" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-1D4ED8?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+    <img src="https://skillicons.dev/icons?i=discord" alt="Discord" />
   </a>
 </div>
